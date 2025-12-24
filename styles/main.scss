@@ -1,0 +1,15 @@
+@use "./normalize";
+@use "./fonts";
+@use "./variables";
+@use "./globals";
+
+@use "./blocks/button";
+@use "./blocks/header";
+@use "./blocks/burger-menu";
+@use "./blocks/hero";
+@use "./blocks/card";
+@use "./blocks/steps";
+@use "./blocks/product-tile";
+@use "./blocks/product";
+@use "./blocks/success";
+@use "./blocks/footer";

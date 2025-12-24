@@ -1,0 +1,17 @@
+:root {
+  --color-light: #fff;
+  --color-dark: #424242;
+  --color-dark-nav: #292929;
+  --color-dark-sign-in: #424242;
+  --color-dark-alt: #424242;
+  --color-accent: #01996D;
+  --color-accent-bg: #245852;
+  --color-accent-transparent: rgba(1, 153, 109, 0.2);
+  --color-black: #000;
+  --font-family-base: "Lato", sans-serif;
+  --font-family-accent: "Amiri", sans-serif;
+  --container-width: 1440px;
+  --transition-duration: 0.3s;
+}
+
+/*# sourceMappingURL=variables.css.map */

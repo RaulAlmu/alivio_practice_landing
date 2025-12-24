@@ -1,0 +1,74 @@
+.header {
+  &__inner,
+  &__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__inner {
+    column-gap: 16px;
+    padding-block: 17px;
+  }
+
+  &__list {
+    column-gap: 72px;
+
+    @media screen and (max-width: 1280px) {
+      column-gap: 64px;
+    }
+
+    @media screen and (max-width: 1024px) {
+      column-gap: 36px;
+    }
+
+    @media screen and (max-width: 768px) {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 70%;
+      height: 100vh;
+      background-color: var(--color-light);
+      flex-direction: column;
+      justify-content: start;
+      row-gap: 20px;
+      padding: 80px 20px 20px;
+      box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+      transition: right var(--transition-duration) ease;
+      z-index: 10;
+    }
+
+    &.active {
+      right: 0;
+    }
+  }
+
+  &__item {
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 110%;
+      height: 2px;
+      background-color: var(--color-accent);
+
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-duration);
+    }
+
+    &:hover {
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    column-gap: 0;
+  }
+}

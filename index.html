@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alivio</title>
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script src="./scripts/main.js" type="module" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <a href="/" class="header__link--logo">
+        <img src="./images/Logo.png" alt="" class="header__image" width="80" height="23" loading="lazy" />
+      </a>
+      <nav class="header__menu">
+        <ul class="header__list" id="header-list">
+          <li class="header__item">
+            <a href="/" class="header__link">Why Alivio</a>
+          </li>
+          <li class="header__item">
+            <a href="/" class="header__link">Solutions</a>
+          </li>
+          <li class="header__item">
+            <a href="/" class="header__link">Community</a>
+          </li>
+          <li class="header__item">
+            <a href="/" class="header__link">Pricing</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__buttons">
+        <button class="header__button button button--light">Sign in</button>
+        <a href="/" class="header__button button">Start Trial</a>
+      </div>
+      <div class="header__burger-button burger-button" id="burger-button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="main__hero hero">
+      <div class="hero__inner container">
+        <h1 class="hero__title">Be aware, Manage well</h1>
+        <p class="hero__description">
+          Everyone experiences stress in different ways. Let Alivio guide you,
+          in a personalized journal experience, to overcome your stress.
+        </p>
+        <a href="/" class="hero__button button">Find Your Way</a>
+      </div>
+    </section>
+
+    <section class="main__steps steps">
+      <div class="steps__inner container">
+        <div class="steps__info">
+          <h3 class="steps__tag">How it works</h3>
+          <h2 class="steps__title">
+            Understand & Release the stress in 3 steps
+          </h2>
+          <p class="steps__description">
+            Alivio offers as many journals it takes, tackling different areas
+            such as anxiety, overwhelmedness, sadness, or anger, and a variety
+            of personal causes, to help you become aware of your emotions, and
+            guide you in how to manage stress.
+          </p>
+        </div>
+        <div class="steps__card-wrapper">
+          <div class="steps__card card">
+            <div class="card__inner">
+              <p class="card__number">01</p>
+              <h4 class="card__title">Personalize</h4>
+            </div>
+
+            <p class="card__description">
+              Answer a quick survey about how you express yourself, what
+              causes you stress, and what area would you like to work on. This
+              way, we can fully personalize your journal!
+            </p>
+            <img src="./images/card/card1.jpg" alt="" class="card__image" width="390" height="492" loading="lazy" />
+          </div>
+          <div class="steps__card card">
+            <div class="card__inner">
+              <p class="card__number">02</p>
+              <h4 class="card__title">Write & Understand</h4>
+            </div>
+            <p class="card__description">
+              Write, draw, reflect, understand. Alivio will guide you through
+              the prompts and will help you manage your stress!
+            </p>
+            <img src="./images/card/card2.jpg" alt="" class="card__image" width="390" height="492" loading="lazy" />
+          </div>
+          <div class="steps__card card">
+            <div class="card__inner">
+              <p class="card__number">03</p>
+              <h4 class="card__title">Alivio!</h4>
+            </div>
+            <p class="card__description">
+              Now you are aware, and have a way to manage and overcome your
+              own stress. What are you waiting for? Alivio today!
+            </p>
+            <img src="./images/card/card3.jpg" alt="" class="card__image" width="390" height="492" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="Main__success success">
+      <div class="success__inner container">
+        <div class="success__info">
+          <h2 class="success__title">
+            Let's hear about Kayla's success story
+          </h2>
+          <p class="success__description">
+            See how well Alivio works in a real customer’s life.
+          </p>
+          <a href="/" class="success__button button">Let’s get started</a>
+        </div>
+        <div class="success__video-wrapper">
+          <video poster="./images/success-poster.jpg" class="success__video" width="896" height="516" controls muted>
+            <source src="./video/video1.mp4" type="video/mp4" />
+            <source src="./video/video2.webm" type="video/webm" />
+          </video>
+          <div class="success__video-overlay"></div>
+          <svg width="81" height="81" viewBox="0 0 81 81" class="success__icon">
+            <path
+              d="M40.4232 0C18.1325 0 0 18.1342 0 40.4232C0 62.7122 18.1325 80.8464 40.4232 80.8464C62.7139 80.8464 80.8464 62.7122 80.8464 40.4232C80.8464 18.1342 62.7139 0 40.4232 0ZM40.4232 77.4778C19.9912 77.4778 3.36855 60.8552 3.36855 40.4232C3.36855 19.9912 19.9912 3.36855 40.4232 3.36855C60.8552 3.36855 77.4778 19.9912 77.4778 40.4232C77.4778 60.8552 60.8552 77.4778 40.4232 77.4778Z"
+              fill="white" />
+            <path
+              d="M56.4936 39.007L32.9135 23.8483C32.397 23.5111 31.7292 23.493 31.1963 23.7857C30.6534 24.0818 30.3178 24.6477 30.3178 25.2645V55.5819C30.3178 56.1987 30.6534 56.7646 31.1963 57.0607C31.4462 57.1973 31.7259 57.2663 32.0022 57.2663C32.318 57.2663 32.6371 57.1774 32.9135 56.9981L56.4936 41.8394C56.9739 41.5303 57.2667 40.9956 57.2667 40.4232C57.2667 39.8508 56.9739 39.3163 56.4936 39.007ZM33.6864 52.4962V28.3502L52.4671 40.4232L33.6864 52.4962Z"
+              fill="white" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="main__product product">
+      <div class="product__inner container">
+        <div class="product__images">
+          <img src="./images/product-image.png" alt="" class="product__image" width="639" height="573" loading="lazy" />
+          <div class="product__tile tile">
+            <h4 class="tile__title">Customized For</h4>
+            <img src="./images/product-avatar.png" alt="" class="tile__image" width="56" height="56" loading="lazy" />
+            <p class="tile__name">Mikayla</p>
+            <p class="tile__subtitle">Your custom contents</p>
+            <ul class="tile__list">
+              <li class="tile__item">Understand Your Stress</li>
+              <li class="tile__item">Anger Management</li>
+            </ul>
+          </div>
+        </div>
+        <div class="product__info">
+          <h3 class="product__tag">Our product</h3>
+          <h2 class="product__title">
+            You tell us your stress, We make your diar
+          </h2>
+          <p class="product__description">
+            Everyone experiences it, and in different ways. <br />
+            Let Alivio guide you, in a personalized journal experience, to
+            overcome your stress.
+          </p>
+          <a href="/" class="product__button button">Find Your Way</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <a href="/" class="footer__link--logo">
+        <img src="./images/Logo-white.png" alt="" class="footer__image" width="108" height="55" loading="lazy" />
+      </a>
+      <nav class="footer__menu">
+        <ul class="footer__list" id="footer-list">
+          <li class="footer__item">
+            <a href="/" class="footer__link">Why Alivio</a>
+          </li>
+          <li class="footer__item">
+            <a href="/" class="footer__link">Solutions</a>
+          </li>
+          <li class="footer__item">
+            <a href="/" class="footer__link">Community</a>
+          </li>
+          <li class="hfooter__item">
+            <a href="/" class="footer__link">Pricing</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>

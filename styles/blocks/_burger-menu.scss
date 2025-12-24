@@ -1,0 +1,35 @@
+.burger-button {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 6px;
+  z-index: 100;
+
+  @media screen and (max-width: 768px) {
+    display: flex;
+  }
+
+  &.active {
+    & span {
+      &:first-child {
+        transform: rotate(-45deg) translate(-5px, 6px);
+      }
+
+      &:nth-child(2) {
+        opacity: 0;
+      }
+
+      &:last-child {
+        transform: rotate(45deg) translate(-5px, -6px);
+      }
+    }
+  }
+
+  & span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-dark);
+    margin: 3px 0;
+    transition-duration: var(--transition-duration);
+  }
+}
